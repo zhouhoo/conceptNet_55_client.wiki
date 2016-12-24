@@ -1,6 +1,8 @@
 Welcome to the conceptNet_55_client wiki!
 
-folder explanation:
+#folder explanation:
+
+
 .config : basic setting for api request and filter out interested language source, you can change to yours.
 .app : my own examples, given finance corps, search for related commonsense and analysis it. you can add more.
 .cache: to speed up and avoid  duplicate requests , I add two cache mechanism，one for file cache and another for memory cache. file cache is persist but spent more time than memory cache, you can choose by yourself.
